@@ -10,3 +10,5 @@ Here are the current rules:
 * Top-level functions are not fluent.
   * These are used for most element-wise operations, e.g. `abs(_:)`, `exp(_:)`, `mean(_:)`, `pow(_:_:)`. These are distinct from tensor-to-scalar reduction ops of the same name: `mean(_:)` is element-wise mean, while `Tensor.mean()` is scalar-reduction mean.
   * These are also used for more complex, domain-specific operations that can't be described using a single short verb, and for which a fluent API is not desirable. For example, linear algebra operations like `cholesky(_:)` and `qrDecomposition(_:fullMatrices:)` fit in this category.
+
+🚧: rules are open for discussion and subject to change.
