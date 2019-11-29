@@ -13,6 +13,8 @@ Here are the current rules:
   * These are used for most element-wise operations, e.g. `abs(_:)`, `exp(_:)`, `mean(_:)`, `pow(_:_:)`. These are distinct from tensor-to-scalar reduction ops of the same name: `mean(_:)` is element-wise mean, while `Tensor.mean()` is scalar-reduction mean.
   * These are also used for more complex, domain-specific operations that can't be described using a single short verb, and for which a fluent API is not desirable. For example, linear algebra operations like `cholesky(_:)` and `qrDecomposition(_:fullMatrices:)` fit in this category.
 
+Rules are open for discussion and subject to change!
+
 ## Prior art
 
 ### Swift naming
@@ -31,5 +33,3 @@ Python libraries also face the decision of whether to define an API as a top-lev
 Classic TensorFlow defines almost everything as a top-level function, e.g. `tf.add`.
 
 PyTorch uses both [`torch` top-level functions](https://pytorch.org/docs/stable/torch.html) and [`torch.tensor` methods](https://pytorch.org/docs/stable/tensors.html). `torch.tensor` methods are defined in terms of corresponding `torch` top-level functions.
-
-🚧: rules are open for discussion and subject to change.
