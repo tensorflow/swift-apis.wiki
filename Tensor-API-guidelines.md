@@ -17,10 +17,12 @@ Here are the current rules:
 
 ### Swift naming
 
-Math operations are defined as top-level functions or instance methods, rarely computed properties.
+Math operations are defined as top-level functions or instance methods, and rarely computed properties.
 * Top-level functions: [`ElementaryFunctions` protocol requirements](https://github.com/apple/swift-numerics/tree/master/Sources/Real#protocols-and-methods) (`exp`, `log`, `cos`, `pow`, etc).
 * Instance methods: [`FloatingPoint.negate`](https://developer.apple.com/documentation/swift/floatingpoint/1849560-negate), 
 [`FloatingPoint.rounded`](https://developer.apple.com/documentation/swift/floatingpoint/2295900-rounded), [`FloatingPoint.squareRoot`](https://developer.apple.com/documentation/swift/floatingpoint/3017991-squareroot)
+
+The `Tensor` APIs are consistent with this prior art: no math operations are defined as computed properties.
 
 ### Python libraries
 
