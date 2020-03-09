@@ -1,0 +1,3 @@
+We use GitHub issues to track development, new features, and bugs. If you'd like to get help, please reach out on the mailing list [`swift@tensorflow.org`](https://groups.google.com/a/tensorflow.org/forum/#!forum/swift) with your questions.
+
+Pro tip: if you're asking detailed questions, please do include a link to an executable gist, or code repository along with your query, as this helps provide valuable context and can help you get a more informative answer.
