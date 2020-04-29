@@ -1,6 +1,6 @@
 ## `Tensor` API guidelines
 
-`Tensor` APIs are divided among computed properties, instance methods, and computed properties.
+`Tensor` APIs are divided among computed properties, instance methods, and top-level functions.
 
 Here are the current rules:
 
